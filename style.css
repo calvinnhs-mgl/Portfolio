@@ -1569,8 +1569,15 @@ section {
   .detail-title {
     font-size: 2.2rem;
   }
-  
+
+  .btn,
+  .header .btn {
+    padding: 0.45rem 1rem;
+    font-size: 0.82rem;
+  }
+
   .gallery-grid-3rows {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
   }
 }
