@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karya Calvin Hendrawan Sugiarto | Projects Directory</title>
+  <meta name="description"
+    content="Koleksi lengkap proyek dan karya Calvin Hendrawan Sugiarto di bidang UI/UX, Graphic Design, dan Fotografi.">
+  <link rel="stylesheet" href="style.css?v=2.3">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       HEADER / NAVIGATION
+       ========================================== -->
+  <header class="header scrolled" id="header">
+    <div class="container header-nav">
+      <a href="index.html" class="logo">Calvin<span>.H</span></a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="index.html#experience" class="nav-link">Experience</a>
+        <a href="index.html#projects" class="nav-link active">Projects</a>
+        <a href="index.html#education" class="nav-link">Education</a>
+        <a href="index.html#skills" class="nav-link">Skills</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+        </button>
+
+        <a href="assets/CV-CALVIN-HENDRAWAN-SUGIARTO.pdf" download="CV-CALVIN-HENDRAWAN-SUGIARTO.pdf" class="btn btn-primary"
+          style="padding: 0.6rem 1.4rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download CV
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       PROJECTS HEADER & DIRECTORY
+       ========================================== -->
+  <main class="container">
+    <div class="projects-header">
+      <h1>Semua Project</h1>
+      <p>Kumpulan studi kasus, desain komersial, dan karya personal yang mencerminkan dedikasi saya di bidang kreatif
+        visual dan teknologi.</p>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="ui-ux">UI/UX Design</button>
+      <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+      <button class="filter-btn" data-filter="social">Social Media</button>
+      <button class="filter-btn" data-filter="photo">Photography</button>
+    </div>
+
+    <!-- Grid Container -->
+    <div class="projects-grid" id="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card" data-project-id="1" data-category="ui-ux">
+        <div class="project-img-container">
+          <img src="assets/project-uiux.jpg" alt="UI/UX Design Showcase">
+        </div>
+        <div class="project-info">
+          <span class="project-tag">UI/UX Design</span>
+          <h3 class="project-title">Redesign Dashboard & Mobile App</h3>
+          <p class="project-desc">Mendesain interface aplikasi pelacakan kesehatan nexafit dan dashboard analytics
+            premium dengan visual glassmorphism.</p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card" data-project-id="2" data-category="graphic">
+        <div class="project-img-container">
+          <img src="assets/project-flyer.jpg" alt="Design Flyer Showcase">
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Graphic Design</span>
+          <h3 class="project-title">Creative Branding & Flyer Event</h3>
+          <p class="project-desc">Pembuatan desain flyer, poster promosi, dan brosur bisnis modern dengan perpaduan
+            warna jingga dan kontras gelap.</p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card" data-project-id="3" data-category="social">
+        <div class="project-img-container">
+          <img src="assets/project-instagram.jpg" alt="Design Feed Instagram Showcase">
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Social Media Design</span>
+          <h3 class="project-title">Cohesive Instagram Feed Grid</h3>
+          <p class="project-desc">Menyusun konsep tata letak feed Instagram yang estetis dengan tone warna pastel lembut
+            untuk personal branding.</p>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card" data-project-id="4" data-category="photo">
+        <div class="project-img-container">
+          <img src="assets/project-photography.jpg" alt="Photography Showcase">
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Photography</span>
+          <h3 class="project-title">Nature & Product Photography</h3>
+          <p class="project-desc">Mengambil foto produk dan lanskap alam dengan proses editing warna (color grading)
+            menggunakan Adobe Lightroom.</p>
+        </div>
+      </div>
+
+      <!-- Project 5 (Additional Project for Projects Page) -->
+      <div class="project-card" data-project-id="5" data-category="graphic">
+        <div class="project-img-container">
+          <!-- Reusing the flyer thumbnail or generating a clean mockup inside UI -->
+          <img src="assets/project-flyer.jpg" alt="Brand Identity Mockup" style="filter: hue-rotate(180deg);">
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Graphic Design</span>
+          <h3 class="project-title">Brand Identity & Styleguide</h3>
+          <p class="project-desc">Pembuatan logo, palet warna, dan aturan tipografi terlengkap untuk usaha kuliner lokal
+            bertema nusantara.</p>
+        </div>
+      </div>
+
+      <!-- Project 6 (Additional Project for Projects Page) -->
+      <div class="project-card" data-project-id="6" data-category="ui-ux">
+        <div class="project-img-container">
+          <img src="assets/project-uiux.jpg" alt="E-Commerce Interface" style="filter: hue-rotate(90deg);">
+        </div>
+        <div class="project-info">
+          <span class="project-tag">UI/UX Design</span>
+          <h3 class="project-title">E-Commerce Mobile Redesign</h3>
+          <p class="project-desc">Studi kasus mendesain ulang aplikasi e-commerce lokal untuk meningkatkan kemudahan
+            transaksi bagi pengguna usia lanjut.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer" style="margin-top: 8rem;">
+    <div class="container footer-content">
+      <p>© 2026 Resumix. All rights reserved.</p>
+      <p>Didesain & Dikembangkan oleh Calvin H. Sugiarto</p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       DETAIL MODAL DIALOG CONTAINER
+       ========================================== -->
+  <div class="modal-overlay" id="project-modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Content injected dynamically via main.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
